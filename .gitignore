@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Data / artifacts (usually large)
+dataset/
+**/dataset/
+*.h5
+*.model
+mask_detector.model
+**/mask_detector.model
+plot.png
+**/face_detector/*.caffemodel
+
